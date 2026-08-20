@@ -33,7 +33,7 @@
   - Easy-to-understand topic breakdowns with acronyms (e.g. `B-M-G-D`, `C-O-P-D`), practical business examples, and key formula blocks.
 
 - 🎯 **Interactive Topic Quizzes**
-  - Topic-level MCQ tests with instant evaluation, detailed explanations, score tracking, and victory confetti.
+  - Topic-level MCQ tests with dynamic option shuffling, balanced A-D distribution, instant evaluation, detailed pedagogical explanations, score tracking, and victory confetti.
 
 - 📄 **Solved Previous Year Question (PYQ) Bank**
   - Past term-end exam questions categorized by **5 Marks**, **10 Marks**, and **20 Marks** with year tags (**Dec 2023**, **June 2023**, **Dec 2022**) and step-by-step model solutions.

@@ -1,15 +1,46 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import confetti from 'canvas-confetti';
-import { HelpCircle, CheckCircle2, XCircle, RotateCcw, Award, ArrowRight, Sparkles } from 'lucide-react';
+import { HelpCircle, CheckCircle2, XCircle, RotateCcw, Award, ArrowRight, Sparkles, Shuffle } from 'lucide-react';
+
+const shuffleQuestions = (list) => {
+  if (!list || list.length === 0) return [];
+  return list.map(q => {
+    const optionsWithFlag = q.options.map((opt, idx) => ({
+      text: opt,
+      isCorrect: idx === q.correctIndex
+    }));
+
+    for (let i = optionsWithFlag.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [optionsWithFlag[i], optionsWithFlag[j]] = [optionsWithFlag[j], optionsWithFlag[i]];
+    }
+
+    return {
+      ...q,
+      options: optionsWithFlag.map(item => item.text),
+      correctIndex: optionsWithFlag.findIndex(item => item.isCorrect)
+    };
+  });
+};
 
 export default function QuizRunner({ quizList, topicTitle, onQuizComplete }) {
+  const [activeQuestions, setActiveQuestions] = useState(() => shuffleQuestions(quizList));
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedOption, setSelectedOption] = useState(null);
   const [isAnswered, setIsAnswered] = useState(false);
   const [score, setScore] = useState(0);
   const [isCompleted, setIsCompleted] = useState(false);
 
-  if (!quizList || quizList.length === 0) {
+  useEffect(() => {
+    setActiveQuestions(shuffleQuestions(quizList));
+    setCurrentIndex(0);
+    setSelectedOption(null);
+    setIsAnswered(false);
+    setScore(0);
+    setIsCompleted(false);
+  }, [quizList]);
+
+  if (!activeQuestions || activeQuestions.length === 0) {
     return (
       <div 
         className="p-6 sm:p-8 rounded-2xl sm:rounded-3xl border text-center space-y-3"
@@ -22,7 +53,7 @@ export default function QuizRunner({ quizList, topicTitle, onQuizComplete }) {
     );
   }
 
-  const currentQ = quizList[currentIndex];
+  const currentQ = activeQuestions[currentIndex];
 
   const handleSelectOption = (idx) => {
     if (isAnswered) return;
@@ -35,14 +66,14 @@ export default function QuizRunner({ quizList, topicTitle, onQuizComplete }) {
   };
 
   const handleNext = () => {
-    if (currentIndex < quizList.length - 1) {
+    if (currentIndex < activeQuestions.length - 1) {
       setCurrentIndex(prev => prev + 1);
       setSelectedOption(null);
       setIsAnswered(false);
     } else {
       setIsCompleted(true);
       if (onQuizComplete) {
-        onQuizComplete(score + (selectedOption === currentQ.correctIndex ? 1 : 0), quizList.length);
+        onQuizComplete(score + (selectedOption === currentQ.correctIndex ? 1 : 0), activeQuestions.length);
       }
       try {
         confetti({
@@ -55,6 +86,7 @@ export default function QuizRunner({ quizList, topicTitle, onQuizComplete }) {
   };
 
   const handleRestart = () => {
+    setActiveQuestions(shuffleQuestions(quizList));
     setCurrentIndex(0);
     setSelectedOption(null);
     setIsAnswered(false);
@@ -64,7 +96,7 @@ export default function QuizRunner({ quizList, topicTitle, onQuizComplete }) {
 
   if (isCompleted) {
     const finalScore = score;
-    const total = quizList.length;
+    const total = activeQuestions.length;
     const percentage = Math.round((finalScore / total) * 100);
 
     return (
@@ -131,7 +163,7 @@ export default function QuizRunner({ quizList, topicTitle, onQuizComplete }) {
             className="text-[10px] sm:text-xs font-mono font-bold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg border"
             style={{ backgroundColor: 'var(--primary-light)', color: 'var(--text-accent)', borderColor: 'var(--border-color)' }}
           >
-            Q {currentIndex + 1} of {quizList.length}
+            Q {currentIndex + 1} of {activeQuestions.length}
           </span>
           <p className="text-[11px] sm:text-xs mt-1 truncate" style={{ color: 'var(--text-muted)' }}>{topicTitle}</p>
         </div>
@@ -229,7 +261,7 @@ export default function QuizRunner({ quizList, topicTitle, onQuizComplete }) {
             className="w-full sm:w-auto px-6 py-3 rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all shadow-md text-white active:scale-95"
             style={{ backgroundColor: 'var(--primary-500)' }}
           >
-            <span>{currentIndex === quizList.length - 1 ? 'Finish Quiz' : 'Next Question'}</span>
+            <span>{currentIndex === activeQuestions.length - 1 ? 'Finish Quiz' : 'Next Question'}</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>

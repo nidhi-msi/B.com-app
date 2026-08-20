@@ -55,7 +55,7 @@ The IGNOU B.Com Learning App is a client-side multi-tab Single Page Application 
 - **`Dashboard.jsx`**: Platform statistics, semester explorer cards, quick study jump-in links, and answer blueprint preview.
 - **`SyllabusExplorer.jsx`**: Features horizontal Semester Tabs (Sem 1 to 6), subject selection chips, unit/topic index, and study sub-tabs (*Concept Notes*, *Practice Quiz*, *Topic PYQs*).
 - **`ChapterViewer.jsx`**: Renders simplified topic content, memory mnemonics, real-world business examples, and formula boxes.
-- **`QuizRunner.jsx`**: Interactive MCQ quiz player with instant feedback, explanations, score calculations, and canvas-confetti victory animations.
+- **`QuizRunner.jsx`**: Interactive MCQ quiz player featuring runtime Fisher-Yates option randomization, dynamic `correctIndex` tracking, instant feedback, concept explanations, score calculations, and canvas-confetti victory animations.
 - **`PYQBank.jsx`**: Solved past exam question bank with Marks filter tabs (`All Questions`, `5 Marks`, `10 Marks`, `20 Marks`), semester dropdown, and question search.
 - **`AnswerGuide.jsx`**: 4-Block Answer Blueprint organized into 4 sub-tabs (*Word & Time Matrix*, *4-Block Blueprint*, *Solved Model Answers*, *Exam Day Checklist*).
 - **`ProgressTracker.jsx`**: Degree completion analytics, quiz accuracy %, total quizzes mastered, and semester subject checklist.

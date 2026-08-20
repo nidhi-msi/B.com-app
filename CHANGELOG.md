@@ -5,6 +5,18 @@ All notable changes to the **IGNOU B.Com Learning App** will be documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-08-20
+
+### Fixed
+- **Quiz Option Distribution Balance (`ignouSyllabus.js`)**: Eliminated Option B bias across all 56 quiz questions. The correct answers are now evenly distributed across all four choices:
+  - Option A: 14 questions (25%)
+  - Option B: 14 questions (25%)
+  - Option C: 14 questions (25%)
+  - Option D: 14 questions (25%)
+- **Dynamic Fisher-Yates Option Shuffling (`QuizRunner.jsx`)**: Implemented runtime option randomization on quiz initialization and retake (`handleRestart`), dynamically mapping `correctIndex` so questions never have predictable option placements while maintaining 100% score evaluation accuracy.
+
+---
+
 ## [1.3.0] - 2026-08-20
 
 ### Added

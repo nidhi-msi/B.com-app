@@ -45,23 +45,23 @@ Key Concepts to Remember:
                     question: "Which accounting concept requires that the personal drawings of a proprietor must be recorded separately from business expenditures?",
                     options: [
                       "Money Measurement Concept",
-                      "Business Entity Concept",
                       "Going Concern Concept",
+                      "Business Entity Concept",
                       "Cost Concept"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "The Business Entity Concept establishes that the owner and the business enterprise are two distinct entities. Hence personal expenses are classified under Drawings."
                   },
                   {
                     id: "q131-2",
                     question: "If Total Assets = ₹8,50,000 and External Liabilities = ₹3,20,000, what is the proprietor's Capital?",
                     options: [
-                      "₹11,70,000",
                       "₹5,30,000",
+                      "₹11,70,000",
                       "₹3,20,000",
                       "₹6,50,000"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Using the Accounting Equation: Capital = Assets - Liabilities = ₹8,50,000 - ₹3,20,000 = ₹5,30,000."
                   },
                   {
@@ -69,11 +69,11 @@ Key Concepts to Remember:
                     question: "Fixed assets are recorded at historical cost less accumulated depreciation rather than liquidation value primarily due to which concept?",
                     options: [
                       "Conservatism Concept",
-                      "Going Concern Concept",
                       "Matching Concept",
-                      "Materiality Concept"
+                      "Materiality Concept",
+                      "Going Concern Concept"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "The Going Concern Concept assumes the enterprise will continue operating into the foreseeable future, justifying the depreciation of historical cost over useful life."
                   },
                   {
@@ -150,12 +150,12 @@ Key Accounting Standards in IGNOU CBCS:
                     id: "q131-5",
                     question: "According to AS-2 (Valuation of Inventories), inventory should be valued at:",
                     options: [
+                      "Cost or Net Realizable Value, whichever is lower",
                       "Historical Cost only",
                       "Net Realizable Value only",
-                      "Cost or Net Realizable Value, whichever is lower",
                       "Replacement Cost"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 0,
                     explanation: "AS-2 strictly mandates that inventories be valued at the lower of historical cost and net realizable value (NRV) in accordance with the principle of prudence."
                   },
                   {
@@ -163,23 +163,23 @@ Key Accounting Standards in IGNOU CBCS:
                     question: "Which of the following costs is capitalized under AS-10 (Property, Plant and Equipment)?",
                     options: [
                       "Routine administrative and general overheads",
-                      "Site preparation and direct installation charges",
                       "Costs of inaugurating a new facility",
+                      "Site preparation and direct installation charges",
                       "Initial operating losses"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "Under AS-10, only directly attributable costs to bring the asset to its working condition for intended use (such as site preparation and installation) are capitalized."
                   },
                   {
                     id: "q131-7",
                     question: "Which accounting standard governs the 'Disclosure of Accounting Policies' in India?",
                     options: [
-                      "AS-1",
                       "AS-3",
+                      "AS-1",
                       "AS-9",
                       "AS-20"
                     ],
-                    correctIndex: 0,
+                    correctIndex: 1,
                     explanation: "AS-1 deals with the disclosure of all significant accounting policies followed in the preparation and presentation of financial statements."
                   }
                 ],
@@ -242,11 +242,11 @@ Adhering to AS-2 ensures conservative profits and realistic working capital valu
                     question: "An asset is purchased for ₹2,20,000 with an estimated scrap value of ₹20,000 and useful life of 5 years. What is the annual depreciation under SLM?",
                     options: [
                       "₹44,000",
-                      "₹40,000",
                       "₹50,000",
-                      "₹36,000"
+                      "₹36,000",
+                      "₹40,000"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "Annual Depreciation = (Cost - Scrap) / Life = (₹2,20,000 - ₹20,000) / 5 = ₹2,00,000 / 5 = ₹40,000."
                   },
                   {
@@ -254,11 +254,11 @@ Adhering to AS-2 ensures conservative profits and realistic working capital valu
                     question: "Which depreciation method is legally recognized for claiming depreciation allowances under the Indian Income Tax Act 1961?",
                     options: [
                       "Straight Line Method (SLM)",
-                      "Written Down Value Method (WDV)",
                       "Annuity Method",
-                      "Insurance Policy Method"
+                      "Insurance Policy Method",
+                      "Written Down Value Method (WDV)"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "Under Section 32 of the Income Tax Act 1961, depreciation is computed on the block of assets using the Written Down Value (WDV) method."
                   }
                 ],
@@ -340,11 +340,11 @@ WDV is required for income tax purposes and is suitable for plant, machinery, an
                     question: "Perpetual succession in a joint stock company means:",
                     options: [
                       "The company must operate forever without change",
-                      "The company's existence is independent of the death or insolvency of its shareholders",
                       "Directors cannot be removed by shareholders",
+                      "The company's existence is independent of the death or insolvency of its shareholders",
                       "Shares cannot be transferred to outsiders"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "Perpetual succession signifies that members may come and go, but the company's legal existence continues until formally dissolved under law."
                   }
                 ],
@@ -398,12 +398,12 @@ F.W. Taylor's Scientific Management:
                     id: "q132-3",
                     question: "Which principle of Henri Fayol states that an employee should receive orders from one superior only?",
                     options: [
-                      "Unity of Direction",
                       "Unity of Command",
+                      "Unity of Direction",
                       "Scalar Chain",
                       "Order"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Unity of Command dictates that an individual employee must be accountable to and receive directives from one immediate boss only to prevent confusion."
                   },
                   {
@@ -493,22 +493,22 @@ Essential Elements under Section 10:
                     options: [
                       "Voidable at the option of the minor",
                       "Valid and fully enforceable",
-                      "Void ab initio (void from the beginning)",
-                      "Illegal and punishable"
+                      "Illegal and punishable",
+                      "Void ab initio (void from the beginning)"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 3,
                     explanation: "As ruled in Mohori Bibee v. Dharmodas Ghose (1903), any agreement with a minor is void ab initio because a minor lacks the legal capacity to contract."
                   },
                   {
                     id: "q133-2",
                     question: "Consent is said to be free when it is not caused by:",
                     options: [
-                      "Adequate consideration",
                       "Coercion, Undue Influence, Fraud, or Misrepresentation",
+                      "Adequate consideration",
                       "Written documentation",
                       "Witness signatures"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Under Section 14, consent is free when not induced by coercion (Sec 15), undue influence (Sec 16), fraud (Sec 17), misrepresentation (Sec 18), or mistake."
                   },
                   {
@@ -516,11 +516,11 @@ Essential Elements under Section 10:
                     question: "The landmark case 'Balfour v. Balfour' established which foundational principle of contract law?",
                     options: [
                       "Necessity of consideration",
-                      "Intention to create legal relationship",
                       "Doctrine of Privity of Contract",
+                      "Intention to create legal relationship",
                       "Breach of contract damages"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "Balfour v. Balfour established that purely domestic or social promises do not show intention to create legal relationships and cannot be enforced in court."
                   }
                 ],
@@ -603,23 +603,23 @@ In both scenarios, the contract is voidable at the option of the aggrieved party
                     question: "In a contract of sale, a 'Condition' is a stipulation which is:",
                     options: [
                       "Collateral to the main purpose of the contract",
-                      "Essential to the main purpose of the contract",
                       "Optional for both buyer and seller",
+                      "Essential to the main purpose of the contract",
                       "Only applicable for imported products"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "Under Section 12(2), a condition is a foundational term essential to the contract; breach gives the aggrieved party the right to cancel the contract."
                   },
                   {
                     id: "q133-5",
                     question: "Under the Consumer Protection Act 2019, the pecuniary jurisdiction of the District Consumer Commission is up to:",
                     options: [
-                      "₹20 Lakhs",
                       "₹50 Lakhs",
+                      "₹20 Lakhs",
                       "₹1 Crore",
                       "₹10 Crores"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Under the updated CPA 2019 rules, District Commissions hear consumer claims up to ₹50 Lakhs (revised threshold)."
                   }
                 ],
@@ -686,11 +686,11 @@ Caveat Emptor ('Let the Buyer Beware') establishes that the buyer takes the risk
                     question: "If in an asymmetric distribution, Mean = 30 and Median = 28, what is the value of the empirical Mode?",
                     options: [
                       "26",
-                      "24",
                       "32",
-                      "29"
+                      "29",
+                      "24"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "Using the empirical formula: Mode = 3*Median - 2*Mean = 3(28) - 2(30) = 84 - 60 = 24."
                   },
                   {
@@ -709,12 +709,12 @@ Caveat Emptor ('Let the Buyer Beware') establishes that the buyer takes the risk
                     id: "q134-3",
                     question: "Which average is calculated by taking the reciprocal of the arithmetic mean of reciprocals of given values?",
                     options: [
-                      "Geometric Mean",
                       "Harmonic Mean",
+                      "Geometric Mean",
                       "Median",
                       "Weighted Mean"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Harmonic Mean is the reciprocal of the arithmetic mean of the reciprocals of the observations, primarily used for averaging speed, rates, and ratios."
                   }
                 ],
@@ -776,11 +776,11 @@ Formula: C.V. = (sigma / x_bar) * 100
                     question: "If the two regression coefficients are b_yx = 0.8 and b_xy = 0.45, what is the correlation coefficient r?",
                     options: [
                       "0.36",
-                      "0.60",
                       "0.65",
+                      "0.60",
                       "0.72"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "r = Sqrt(b_yx * b_xy) = Sqrt(0.8 * 0.45) = Sqrt(0.36) = 0.60."
                   },
                   {
@@ -882,12 +882,12 @@ Six Mandatory Clauses:
                     id: "q135-1",
                     question: "Which landmark English case established the doctrine of Separate Legal Entity of a registered company?",
                     options: [
-                      "Salomon v. Salomon & Co. Ltd.",
                       "Carlill v. Carbolic Smoke Ball Co.",
                       "Royal British Bank v. Turquand",
-                      "Daimler Co. v. Continental Tyre Co."
+                      "Daimler Co. v. Continental Tyre Co.",
+                      "Salomon v. Salomon & Co. Ltd."
                     ],
-                    correctIndex: 0,
+                    correctIndex: 3,
                     explanation: "Salomon v. Salomon & Co. Ltd. (1897) firmly established that once incorporated, a company is a distinct legal person separate from its shareholders and directors."
                   },
                   {
@@ -895,11 +895,11 @@ Six Mandatory Clauses:
                     question: "An act performed by the board of directors that exceeds the powers specified in the company's Objects Clause of MoA is:",
                     options: [
                       "Valid if approved by Managing Director",
-                      "Ultra Vires the company and completely void",
                       "Voidable at the option of creditors",
-                      "Valid with penalty fine"
+                      "Valid with penalty fine",
+                      "Ultra Vires the company and completely void"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "Acts beyond the powers authorized in the Objects Clause of the Memorandum of Association are Ultra Vires the company, rendering them null, void, and un-ratifiable."
                   },
                   {
@@ -995,12 +995,12 @@ Must satisfy BOTH:
                     id: "q136-2",
                     question: "Income earned and received in London from a business controlled wholly from India is taxable in India for:",
                     options: [
-                      "Resident and Ordinarily Resident (ROR) only",
                       "ROR and Resident but Not Ordinarily Resident (RNOR)",
+                      "Resident and Ordinarily Resident (ROR) only",
                       "Non-Resident (NR) only",
                       "Not taxable in India for anyone"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Foreign business income controlled from India is taxable for both ROR and RNOR, but exempt for Non-Residents (NR)."
                   },
                   {
@@ -1077,23 +1077,23 @@ A resident becomes Resident and Ordinarily Resident (ROR) if they satisfy BOTH:
                     question: "What is the maximum permissible deduction limit under Section 80C of the Income Tax Act?",
                     options: [
                       "₹1,00,000",
-                      "₹1,50,000",
                       "₹2,00,000",
-                      "₹2,50,000"
+                      "₹2,50,000",
+                      "₹1,50,000"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "The aggregate deduction limit under Sections 80C, 80CCC, and 80CCD(1) is capped at ₹1,50,000 per financial year."
                   },
                   {
                     id: "q136-5",
                     question: "Under Section 24(b), what is the maximum deduction allowed for interest on home loan for a self-occupied residential property?",
                     options: [
-                      "₹1,50,000",
                       "₹2,00,000",
+                      "₹1,50,000",
                       "₹50,000",
                       "Full interest without limit"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Section 24(b) permits a maximum interest deduction of ₹2,00,000 per annum on housing loan for self-occupied residential house property."
                   }
                 ],
@@ -1161,11 +1161,11 @@ Taxable HRA = ₹1,44,000 - ₹1,32,000 = ₹12,000 included in Gross Salary.`
                     question: "Which Excel function calculates the periodic payment (EMI) for a loan based on constant payments and constant interest rate?",
                     options: [
                       "=PV()",
-                      "=PMT()",
                       "=FV()",
+                      "=PMT()",
                       "=RATE()"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "The =PMT() function calculates the periodic payment for an annuity loan based on constant periodic payments and a fixed interest rate."
                   },
                   {
@@ -1173,11 +1173,11 @@ Taxable HRA = ₹1,44,000 - ₹1,32,000 = ₹12,000 included in Gross Salary.`
                     question: "To perform an exact match lookup in the VLOOKUP formula, the fourth parameter [range_lookup] must be set to:",
                     options: [
                       "TRUE or 1",
-                      "FALSE or 0",
                       "BLANK",
+                      "FALSE or 0",
                       "\"APPROX\""
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "Setting the 4th argument of VLOOKUP to FALSE (or 0) enforces exact matching on the lookup value."
                   }
                 ],
@@ -1249,12 +1249,12 @@ Key Accounting Rules:
                     id: "q137-1",
                     question: "When shares are forfeited for non-payment of call money, the Share Capital Account is debited with:",
                     options: [
-                      "Face value of shares",
                       "Called-up value of shares",
+                      "Face value of shares",
                       "Paid-up value of shares",
                       "Market value of shares"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "On forfeiture, Share Capital is debited with the amount called-up on those shares to reverse the capital originally recognized."
                   },
                   {
@@ -1262,11 +1262,11 @@ Key Accounting Rules:
                     question: "The net balance remaining in the Share Forfeiture Account after reissuing all forfeited shares is transferred to:",
                     options: [
                       "General Reserve",
-                      "Capital Reserve",
                       "Statement of Profit & Loss",
-                      "Securities Premium Account"
+                      "Securities Premium Account",
+                      "Capital Reserve"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "The surplus arising on reissue of forfeited shares is a capital profit and is transferred to Capital Reserve Account."
                   }
                 ],
@@ -1424,12 +1424,12 @@ If Super Profit is negative (Loss), goodwill value is nil.`
                     id: "q138-1",
                     question: "In Cost Accounting, Prime Cost is computed as the aggregate of:",
                     options: [
-                      "Direct Materials + Direct Labor + Direct Expenses",
                       "Direct Materials + Factory Overheads",
                       "Total Cost minus Selling Expenses",
+                      "Direct Materials + Direct Labor + Direct Expenses",
                       "Factory Cost + Administrative Overheads"
                     ],
-                    correctIndex: 0,
+                    correctIndex: 2,
                     explanation: "Prime Cost is the sum total of all direct production costs: Direct Materials, Direct Labor, and Direct Chargeable Expenses."
                   },
                   {
@@ -1515,11 +1515,11 @@ If Super Profit is negative (Loss), goodwill value is nil.`
                     question: "If Selling Price is ₹50 per unit, Variable Cost is ₹30 per unit, and Total Fixed Cost is ₹1,00,000, what is the Break-Even Point in units?",
                     options: [
                       "2,000 units",
-                      "5,000 units",
                       "3,333 units",
-                      "10,000 units"
+                      "10,000 units",
+                      "5,000 units"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "Contribution per unit = ₹50 - ₹30 = ₹20. BEP in units = Fixed Cost / Contribution per unit = ₹1,00,000 / ₹20 = 5,000 units."
                   },
                   {
@@ -1528,10 +1528,10 @@ If Super Profit is negative (Loss), goodwill value is nil.`
                     options: [
                       "Decreasing selling price per unit",
                       "Increasing fixed production costs",
-                      "Increasing sales volume or increasing selling price",
-                      "Increasing variable costs per unit"
+                      "Increasing variable costs per unit",
+                      "Increasing sales volume or increasing selling price"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 3,
                     explanation: "Margin of Safety (Actual Sales - BEP Sales) expands when total sales volume increases or when contribution per unit rises via higher selling price."
                   }
                 ],
@@ -1600,11 +1600,11 @@ Marginal costing assists leadership in:
                     question: "An online marketplace like OLX where individual consumers buy and sell second-hand goods directly to other consumers is an example of:",
                     options: [
                       "B2B Model",
-                      "B2C Model",
                       "C2C Model",
+                      "B2C Model",
                       "C2B Model"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 1,
                     explanation: "Consumer-to-Consumer (C2C) facilitates direct commercial transactions between individual consumers."
                   },
                   {
@@ -1612,11 +1612,11 @@ Marginal costing assists leadership in:
                     question: "Which Indian organization developed and operates the Unified Payments Interface (UPI)?",
                     options: [
                       "Reserve Bank of India (RBI)",
-                      "National Payments Corporation of India (NPCI)",
                       "State Bank of India (SBI)",
+                      "National Payments Corporation of India (NPCI)",
                       "SEBI"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "NPCI (National Payments Corporation of India) engineered and manages UPI, IMPS, and RuPay payment networks."
                   }
                 ],
@@ -1693,12 +1693,12 @@ Designing the brand's offering and image to occupy a distinctive, valued place i
                     id: "q141-1",
                     question: "Dividing a market into distinct consumer groups based on social class, lifestyle, and personality traits is known as:",
                     options: [
+                      "Psychographic Segmentation",
                       "Geographic Segmentation",
                       "Demographic Segmentation",
-                      "Psychographic Segmentation",
                       "Behavioral Segmentation"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 0,
                     explanation: "Psychographic segmentation groups buyers according to psychological variables: lifestyle, values, and personality characteristics."
                   },
                   {
@@ -1706,11 +1706,11 @@ Designing the brand's offering and image to occupy a distinctive, valued place i
                     question: "In which stage of the Product Life Cycle (PLC) do sales growth slow down due to market saturation and competition reaches its peak?",
                     options: [
                       "Introduction Stage",
-                      "Growth Stage",
                       "Maturity Stage",
+                      "Growth Stage",
                       "Decline Stage"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 1,
                     explanation: "During the Maturity stage, market saturation slows sales growth and price competition becomes intense among existing competitors."
                   }
                 ],
@@ -1775,22 +1775,22 @@ Designing the brand's offering and image to occupy a distinctive, valued place i
                     options: [
                       "Payback Period Method",
                       "Accounting Rate of Return (ARR)",
-                      "Net Present Value (NPV) Method",
-                      "Internal Rate of Return (IRR)"
+                      "Internal Rate of Return (IRR)",
+                      "Net Present Value (NPV) Method"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 3,
                     explanation: "NPV is the most robust criterion because it accounts for time value of money, considers all cash flows, and measures absolute net wealth addition."
                   },
                   {
                     id: "q143-2",
                     question: "Why is the effective cost of debt Kd adjusted by (1 - Tax Rate)?",
                     options: [
-                      "Debt is risk-free for companies",
                       "Interest on debt is a tax-deductible expense providing a tax shield",
+                      "Debt is risk-free for companies",
                       "Banks provide cash subsidies to corporate borrowers",
                       "Tax rate has no impact on debt"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Interest paid on corporate debt is deductible before tax, creating a tax shield that lowers the effective cost of debt to Kd * (1 - T)."
                   }
                 ],
@@ -1857,11 +1857,11 @@ In case of conflict between mutually exclusive projects, the NPV criterion shoul
                     question: "High-net-worth individuals who invest their personal wealth into early-stage seed startups in exchange for equity are known as:",
                     options: [
                       "Commercial Bankers",
-                      "Angel Investors",
                       "Venture Debt Providers",
+                      "Angel Investors",
                       "Underwriters"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "Angel Investors are affluent individuals who provide initial seed capital to startups during high-risk early stages."
                   }
                 ],
@@ -1944,23 +1944,23 @@ A Business Plan is a written roadmap describing an enterprise's operational goal
                     question: "If Current Assets = ₹6,00,000, Inventory = ₹1,50,000, Prepaid Insurance = ₹50,000, and Current Liabilities = ₹2,00,000, what is the Quick Ratio?",
                     options: [
                       "3:1",
-                      "2:1",
                       "2.5:1",
+                      "2:1",
                       "1.5:1"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 2,
                     explanation: "Quick Assets = Current Assets - Inventory - Prepaid = ₹6,00,000 - ₹1,50,000 - ₹50,000 = ₹4,00,000. Quick Ratio = ₹4,00,000 / ₹2,00,000 = 2:1."
                   },
                   {
                     id: "q142-2",
                     question: "An Interest Coverage Ratio of 8 times signifies:",
                     options: [
-                      "The firm cannot pay its interest liabilities",
                       "The operating profit EBIT is 8 times the annual interest obligation, indicating high safety",
+                      "The firm cannot pay its interest liabilities",
                       "The company has too much debt",
                       "Shareholders will receive 8% dividend"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 0,
                     explanation: "Interest Coverage Ratio (EBIT/Interest) of 8x demonstrates strong operating earnings cushion to service debt obligations."
                   }
                 ],
@@ -2022,10 +2022,10 @@ A Business Plan is a written roadmap describing an enterprise's operational goal
                     options: [
                       "Operating Activities",
                       "Investing Activities",
-                      "Financing Activities",
-                      "Extraordinary Activities"
+                      "Extraordinary Activities",
+                      "Financing Activities"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 3,
                     explanation: "Dividend paid represents a return to capital providers and is classified under Financing Activities."
                   },
                   {
@@ -2106,12 +2106,12 @@ Short-term, highly liquid investments readily convertible into known amounts of 
                     id: "q144-1",
                     question: "Under the Companies Act 2013, what is the statutory minimum notice required for calling an Annual General Meeting (AGM)?",
                     options: [
+                      "21 clear days",
                       "7 days",
                       "14 days",
-                      "21 clear days",
                       "30 days"
                     ],
-                    correctIndex: 2,
+                    correctIndex: 0,
                     explanation: "Section 101 mandates at least 21 clear days' notice in writing or electronic mode for convening an AGM."
                   },
                   {
@@ -2215,11 +2215,11 @@ Sd/- Company Secretary (ACS 12345)`
                     question: "The step in the personal selling process that involves researching a potential client's needs before the first meeting is termed:",
                     options: [
                       "Prospecting",
-                      "Pre-approach",
                       "Demonstration",
-                      "Trial Close"
+                      "Trial Close",
+                      "Pre-approach"
                     ],
-                    correctIndex: 1,
+                    correctIndex: 3,
                     explanation: "Pre-approach is the preparatory phase where the salesperson gathers intelligence regarding the prospect's requirements, budget, and decision-makers."
                   }
                 ],

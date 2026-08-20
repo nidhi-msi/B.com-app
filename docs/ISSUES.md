@@ -16,6 +16,11 @@ This document outlines known issues, common error fixes, and browser compatibili
 - **Cause**: High particle count (80 particles) rendered simultaneously.
 - **Fix**: Lowered particle count to 40 for mobile viewports.
 
+### 3. Quiz Questions Option B Placement Bias (Resolved)
+- **Symptom**: Right answers in topic quizzes were predominantly mapped to Option B.
+- **Cause**: Initial dataset generation placed correct choices at `correctIndex: 1`.
+- **Fix**: Rebalanced all 56 questions in `ignouSyllabus.js` evenly across choices A (25%), B (25%), C (25%), and D (25%). Additionally added runtime Fisher-Yates option shuffling in `QuizRunner.jsx` with dynamic answer tracking.
+
 ---
 
 ## 🛠️ Developer Troubleshooting

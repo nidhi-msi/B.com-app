@@ -14,6 +14,7 @@ This document tracks prioritized user stories, feature enhancements, and technic
 | BL-004 | Syllabus | Semester 1-6 tabs and subject chips in `SyllabusExplorer.jsx` | Completed ✅ |
 | BL-005 | PYQs | Quick Marks filter tabs (5, 10, 20 marks) in `PYQBank.jsx` | Completed ✅ |
 | BL-006 | Exam Master | Split answer writing guide into 4 structured sub-tabs in `AnswerGuide.jsx` | Completed ✅ |
+| BL-007 | Quiz | Rebalance dataset options across A-D and add runtime Fisher-Yates shuffling in `QuizRunner.jsx` | Completed ✅ |
 
 ---
 
