@@ -1,9 +1,83 @@
 # Changelog
 
-All notable changes to the **IGNOU B.Com Learning App** will be documented in this file.
+All notable changes to the **IGNOU BCOMAPS Study Hub** (formerly IGNOU B.Com Learning App) will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [2.2.0] - 2026-12-26
+
+### Added
+- **GitHub Pages deployment**: `.github/workflows/deploy.yml` builds the app with Node 20 and publishes `dist/` to GitHub Pages on every push to `main` (also runnable manually from the Actions tab). The workflow enables Pages automatically if it is not already on.
+- **`public/favicon.svg`**: branded graduation-cap favicon (the old `/favicon.svg` link was pointing to a missing file).
+- **`src/utils/assetUrl.js`**: resolves public-folder PDF paths against Vite's base URL.
+
+### Changed
+- **`vite.config.js`**: production builds now use a relative base (`./`) so assets and the 35 official PDFs work when hosted at `https://<user>.github.io/<repo>/` (or any sub-folder), while `npm run dev` still serves from `/`.
+- **PDF links**: `Assignments.jsx`, `PYQBank.jsx` and `App.jsx` global search now open local PDFs through `assetUrl(...)` instead of hard-coded `/downloads/...` paths.
+- **`index.html`**: favicon uses a relative `./favicon.svg` path.
+
+---
+
+## [2.1.1] - 2026-12-26
+
+### Changed
+- **Clarified the BCOMAPS semester structure** so students can see why IGNOU books start at Semester 3:
+  - `src/data/programme.js`: `PROGRAMME_STRUCTURE` now shows all six semesters — Sem 1 (25 defence credits, no IGNOU courses), Sem 2 (20 defence credits, no IGNOU courses), Sem 3 (22 IGNOU credits, in app), Sem 4 (18 IGNOU credits, in app), Sem 5 (14 IGNOU credits, later), Sem 6 (BCOC-138 + 15-credit defence Experiential Learning Project, later). `FIRST_YEAR_NOTE` updated to match IGNOU's current Agniveer brochure and BCOMAPS programme page.
+  - Dashboard "How BCOMAPS works" now renders the full S1–S6 roadmap with the summary "Sem 1–2 = defence training · Sem 3–4 = first IGNOU courses".
+  - Books note button renamed to "Why do books start at Sem 3?".
+
+---
+
+## [2.1.0] - 2026-12-26
+
+### Changed
+- **Cleaner, friendlier UI across the app** — less text, clearer hierarchy, more scannable cards.
+  - **Dashboard**: focused hero ("Learn BCOMAPS, one step at a time.") with a readiness ring and a **Continue learning** button that jumps to the next unread topic; compact study-mode and course cards; All / Sem 3 / Sem 4 course filter; collapsible "How BCOMAPS works" and deadline notes; slim Exam Guide strip.
+  - **Books**: compact page header, segmented semester switch, horizontally scrolling course pills (active pill auto-centers on mobile), subject strip with progress ring, collapsible "How does 'first year' work?" note, restyled course outline and a sticky Notes / Quiz / PYQs tab bar.
+  - **Chapter reader**: breadcrumb meta, reading-time/quiz/PYQ chips, memory trick and example side by side, cleaner formula and flashcard sections, prev/next buttons that show the real neighbouring topic titles; removed duplicate footer action buttons.
+  - **Assignments**: compact header, one-line deadline strip with expandable details, scrollable course pills with progress counts, condensed assignment summary with "Assignment details" and "How to use these answers" toggles, lighter section headers and accordion questions with a circular studied toggle.
+  - **PYQ Bank**: compact header, wrapping marks pills, single-row search + filters, progressive 6-at-a-time list with "Show more", and a collapsible official paper library with a compact 2×2 paper grid per course.
+  - **Exam Guide & Progress**: compact headers, restyled tabs and cards; Progress now has a readiness overview, three metric cards, course rows with inline assignment links, plus PYQ practice and study routine cards.
+  - **Global**: new shared UI kit (`src/components/ui.jsx`) and CSS component classes in `src/index.css` (`ui-card`, `ui-btn`, `ui-chip`, `ui-soft`, `ui-eyebrow`, `ui-progress`, `ui-input`), soft ambient background, consistent `max-w-6xl` container aligned with the header, and a working `animate-fadeIn` animation.
+
+### Fixed
+- Active course pill on mobile now scrolls into view in Books and Assignments.
+- Sticky topic tab bar uses an opaque background so text no longer ghosts behind it.
+- Progress header pluralises "1 quiz attempt" correctly.
+
+---
+
+## [2.0.0] - 2026-12-26
+
+### Added
+- **BCOMAPS programme data (`src/data/programme.js`)**: programme metadata, `FIRST_YEAR_NOTE` (Year 1 = 60-credit defence skill component; first IGNOU assignment year = Semesters 3 & 4), full programme structure map (Sem 3–4 active, Sem 5–6 reference) and session/deadline info with warnings for the PDF-vs-online deadline discrepancy.
+- **Interactive books (`src/data/books/`, `SyllabusExplorer.jsx`, `ChapterViewer.jsx`)**: complete study content for 7 first-year courses (`BCOC-131`, `BCOC-132`, `BCOC-133`, `BEVAE-181`, `BCOC-134`, `BCOC-135`, `BCOC-136`) — 28 units, 57 topics with notes, mnemonics, examples, formula blocks, flip flashcards and 114 quiz questions; font-size controls, mark-as-read, previous/next topic, topic-linked PYQs.
+- **July 2026 assignments (`src/data/assignments/`, `Assignments.jsx`)**: all 82 questions (100 marks per course, 30% weightage) from the official IGNOU assignment PDFs with original student-style model answers and writing tips; per-question "Mark studied" tracking and official PDF links.
+- **Solved PYQ bank (`src/data/pyqs/`, `PYQBank.jsx`)**: 43 solved questions (31 descriptive + 12 actual `BEVAE-181` MCQs) for Dec 2024, June 2025, Dec 2025 and June 2026, filters by marks/semester/course/session/keywords, MCQ correct-option highlighting and explanations, inline topic PYQs, and an official library of all 28 question paper PDFs.
+- **Official PDFs inside the project**: 7 assignment PDFs in `public/downloads/bcomaps/assignments/` and 28 PYQ PDFs in `public/downloads/bcomaps/pyq/`.
+- **`FormattedAnswer.jsx`**: safe renderer for the markdown-like answer syntax (`##` headings, lists, bold, pipe tables, fenced pre blocks).
+- **Global search** across courses, topics, assignment questions, solved PYQs and official papers, with direct navigation to the matching topic or assignment question.
+- **BCOMAPS Dashboard**: programme hero, live stats, quick actions, course cards and programme structure map.
+- **Progress tracking v2**: `readTopics` and `studiedAssignmentQuestions` added to `ignou_bcom_progress` (with migration of older saved data); readiness score (reading 45%, assignments 35%, quizzes 20%), quiz accuracy and semester/course breakdowns.
+
+### Changed
+- **Navigation (`Navbar.jsx`, `MobileTabBar.jsx`)**: rebranded to IGNOU BCOMAPS with 6 tabs — Dashboard, Books, Assignments, PYQs, Exam Guide, Progress. Tab labels show from `lg`, inline search only from `2xl`, expandable search below that, and temporary header panels close on tab change.
+- **Tab switching** now resets scroll position to the top.
+- **`SyllabusExplorer`** handles semester resets separately from focus-topic jumps (from search / PYQ Bank) and shows session info inline in the page header.
+- **`Exam Guide` (`AnswerGuide.jsx`)** and **`ProgressTracker.jsx`** rebranded for BCOMAPS; mobile stat labels wrap instead of truncating.
+- **`index.html`** title, description and branding updated.
+- **`README.md`** and **`.agent/rules.md`** updated for BCOMAPS data layout, PDF locations and progress schema.
+
+### Fixed
+- **Quiz result score**: `QuizRunner` passed the last question's mark twice to `onQuizComplete`; final score now matches the displayed score and is stored correctly in `completedTopics`.
+- **Topic jump from PYQ Bank/search** could be overwritten by the semester-reset effect; reset and focus effects are now separate.
+- **Header horizontal overflow at 1024–1280 px** and **collapsed inline search at 1440 px** fixed by adjusting breakpoints and giving the search field a fixed width.
+
+### Removed
+- Old B.Com (CBCS) dashboard, syllabus explorer and PYQ content from the mounted app (legacy `src/data/ignouSyllabus.js` is kept on disk but is no longer imported).
+
+---
 
 ## [1.3.1] - 2026-08-20
 

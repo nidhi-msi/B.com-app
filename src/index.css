@@ -273,3 +273,218 @@
   touch-action: pan-x;
 }
 
+/* ---------------------------------------------
+   UI kit — shared visual language for the app
+   --------------------------------------------- */
+@layer components {
+  .ui-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .ui-card-hover:hover {
+    border-color: var(--border-hover);
+    background-color: var(--bg-card-hover);
+  }
+
+  .ui-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.45);
+  }
+
+  .ui-soft {
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 0.875rem;
+  }
+
+  .ui-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    background-color: var(--primary-light);
+    color: var(--text-accent);
+    border: 1px solid var(--border-color);
+  }
+
+  .ui-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 0.55rem;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    line-height: 1.25rem;
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  .ui-chip-accent {
+    background-color: var(--primary-light);
+    border-color: var(--border-color);
+    color: var(--text-accent);
+  }
+
+  .ui-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.6rem 0.95rem;
+    border-radius: 0.8rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.1rem;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .ui-btn:active {
+    transform: scale(0.97);
+  }
+
+  .ui-btn-sm {
+    padding: 0.4rem 0.65rem;
+    border-radius: 0.65rem;
+    font-size: 0.6875rem;
+    gap: 0.35rem;
+  }
+
+  .ui-btn-primary {
+    background-color: var(--primary-500);
+    color: #ffffff;
+    box-shadow: 0 10px 22px -12px var(--primary-600);
+  }
+
+  .ui-btn-primary:hover {
+    background-color: var(--primary-600);
+  }
+
+  .ui-btn-soft {
+    background-color: var(--bg-input);
+    border-color: var(--border-color);
+    color: var(--text-main);
+  }
+
+  .ui-btn-soft:hover {
+    border-color: var(--border-hover);
+    background-color: var(--bg-card-hover);
+  }
+
+  .ui-btn-tint {
+    background-color: var(--primary-light);
+    border-color: transparent;
+    color: var(--text-accent);
+  }
+
+  .ui-btn-tint:hover {
+    border-color: var(--border-hover);
+  }
+
+  .ui-icon-tile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.8rem;
+  }
+
+  .ui-progress {
+    height: 0.375rem;
+    border-radius: 9999px;
+    background-color: rgba(148, 163, 184, 0.25);
+    background-color: color-mix(in srgb, var(--text-muted) 24%, transparent);
+    overflow: hidden;
+  }
+
+  .ui-progress > span {
+    display: block;
+    height: 100%;
+    border-radius: 9999px;
+    background-color: var(--primary-500);
+    transition: width 0.5s ease;
+  }
+
+  .ui-input {
+    width: 100%;
+    border-radius: 0.75rem;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-input);
+    color: var(--text-main);
+    padding: 0.55rem 0.75rem;
+    font-size: 0.75rem;
+    outline: none;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .ui-input::placeholder {
+    color: var(--text-muted);
+    opacity: 0.75;
+  }
+
+  .ui-input:focus {
+    border-color: var(--border-hover);
+    box-shadow: 0 0 0 3px var(--primary-light);
+  }
+
+  .ui-divider {
+    border-top: 1px solid var(--border-color);
+  }
+
+  .ui-section-title {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: var(--text-main);
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+/* Gentle entrance animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.28s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fadeIn {
+    animation: none;
+  }
+}
+
+/* Accessible focus ring */
+:where(button, a, input, select, [role='button']):focus-visible {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+}
+
+/* Themed soft scroll thumb on dark surfaces */
+select option {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+}
+

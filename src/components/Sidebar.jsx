@@ -1,5 +1,5 @@
 import React from 'react';
-import { SYLLABUS_DATA } from '../data/ignouSyllabus';
+import { SYLLABUS_DATA } from '../data/books/index.js';
 import { BookOpen, Layers, Award, Sparkles, ChevronRight, FileCheck, CheckCircle2 } from 'lucide-react';
 
 export default function Sidebar({ selectedSem, setSelectedSem, selectedSubject, setSelectedSubject, activeTab, setActiveTab, userProgress }) {
@@ -16,7 +16,7 @@ export default function Sidebar({ selectedSem, setSelectedSem, selectedSubject, 
             <Layers className="w-3.5 h-3.5" style={{ color: 'var(--text-accent)' }} />
             Select Semester
           </h3>
-          <span className="text-[10px] font-mono opacity-70" style={{ color: 'var(--text-muted)' }}>6 Semesters</span>
+          <span className="text-[10px] font-mono opacity-70" style={{ color: 'var(--text-muted)' }}>First IGNOU Year</span>
         </div>
 
         <div className="grid grid-cols-3 lg:grid-cols-1 gap-1.5">
@@ -137,7 +137,7 @@ export default function Sidebar({ selectedSem, setSelectedSem, selectedSubject, 
             color: '#ffffff'
           }}
         >
-          <span>Open Exam Master</span>
+          <span>Open Exam Guide</span>
           <ChevronRight className="w-3.5 h-3.5" />
         </button>
       </div>
